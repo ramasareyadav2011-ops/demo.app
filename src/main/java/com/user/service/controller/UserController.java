@@ -34,4 +34,10 @@ public class UserController {
 		ResponseDto responseDto = userService.getUser(userId);
 		return ResponseEntity.ok(responseDto);
 	}
+	@GetMapping()
+	public String getUser() {
+
+		return "hello";
+	}
+	
 }
